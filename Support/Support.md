@@ -142,7 +142,7 @@ FrameworkDisplayName
 
 Comme c'est du .NET (C#), on peut le décompiler proprement avec **dnSpy** sur une machine Windows pour lire directement le code source.
 
-![Décompilation de UserInfo.exe dans dnSpy](images/dnspy-userinfo.png)
+![Décompilation de UserInfo.exe dans dnSpy](./dnspy-userinfo.png)
 
 ### 1.4 Extraction du mot de passe LDAP
 
